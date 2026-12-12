@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Онлайн-смета — графическая обложка</title>
+  <rect width="1200" height="630" fill="#f5f5f2"/>
+  <rect x="57" y="58" width="1086" height="514" rx="32" fill="#fff" stroke="#dfe0df"/>
+  <rect x="93" y="94" width="58" height="58" rx="15" fill="#5366ed"/>
+  <path d="M133 112a19 19 0 1 0 0 27" fill="none" stroke="#fff" stroke-width="7"/>
+  <circle cx="137" cy="140" r="5" fill="#d5ed91"/>
+  <text x="169" y="135" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" fill="#20212a">смета</text>
+  <text x="100" y="274" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" fill="#20212a">Соберите сайт.</text>
+  <text x="100" y="358" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" fill="#5366ed">Поймите стоимость.</text>
+  <text x="103" y="445" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#646779">Предварительный расчёт по формату и функциям</text>
+  <circle cx="1053" cy="472" r="42" fill="#d5ed91"/>
+  <path d="M1037 487l32-32m-23 0h23v23" stroke="#20212a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
